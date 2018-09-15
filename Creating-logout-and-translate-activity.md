@@ -26,3 +26,12 @@
 ## String array for converting source text from one to another language
 ![](https://github.com/lakshmanamettu/cs5551_team12_icp/blob/master/ICP4/Documentation/string.PNG)
 ### Above page having code containing string array for different languages along with array name as country array and app name as translate activity. 
+# Bonus Questions Answers
+### 1.Differentiate –Linear, Framed, Relative & Constrained layouts.
+In Linear layout, children containers are organised in linear or vertical fashion. In Relative layout, Tracing of children containers easy.Like tree structure. In Framed layouts, to load child one above another, like cards inside a frame, we can place one above another or anywhere inside the frame. In Constrained layouts, is similar to a Relative Layout in that it uses relations to position and size widgets, but has additional flexibility and is easier to use in the Layout Editor.
+
+### 2.Differentiate –implicit and explicit intent.
+Explicit intents are used to call application activity whereas implicit intents are used to call system level activity to choose the target.
+
+### 3.Do the android apps have main() –Justify your answer in either case.
+There is no need of main() for android apps, In the case of Android, the Dalvik Virtual Machine is designed to find a class which is a subclass of Activity and which is set as a LAUNCHER to start the execution of the application from its onCreate() method, so there is no need of a main() method
